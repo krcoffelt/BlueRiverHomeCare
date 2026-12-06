@@ -1,0 +1,4659 @@
+{
+  "retrievedDate": "2026-12-04",
+  "metrics": {
+    "archetype": "keyword-table",
+    "title": "Keyword metrics — 14 keyword(s)",
+    "subtitle": "US",
+    "summary": "14 keyword(s), 12 with data (US). Volume 0–60,500.",
+    "columns": [
+      {
+        "key": "volume",
+        "label": "Volume",
+        "format": "integer"
+      },
+      {
+        "key": "cpc",
+        "label": "CPC",
+        "format": "currency"
+      },
+      {
+        "key": "difficulty",
+        "label": "Difficulty",
+        "format": "integer"
+      },
+      {
+        "key": "competition",
+        "label": "Competition",
+        "format": "decimal"
+      },
+      {
+        "key": "intents",
+        "label": "Intent",
+        "format": "intents"
+      }
+    ],
+    "rows": [
+      {
+        "keyword": "companion care",
+        "cells": {
+          "volume": 60500,
+          "cpc": 1.98,
+          "difficulty": 48,
+          "competition": 0.1,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [
+          47500, 60500, 74000, 74000, 74000, 74000, 74000, 74000, 74000, 74000,
+          74000, 60500
+        ],
+        "dataFound": true
+      },
+      {
+        "keyword": "senior loneliness",
+        "cells": {
+          "volume": 110,
+          "cpc": 1.83,
+          "difficulty": 59,
+          "competition": 0.08,
+          "intents": ["I"]
+        },
+        "sparkline": [
+          110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110
+        ],
+        "dataFound": true
+      },
+      {
+        "keyword": "winter activities for seniors",
+        "cells": {
+          "volume": 70,
+          "cpc": 0,
+          "difficulty": 4,
+          "competition": 0.16,
+          "intents": ["I"]
+        },
+        "sparkline": [70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70],
+        "dataFound": true
+      },
+      {
+        "keyword": "senior isolation",
+        "cells": {
+          "volume": 70,
+          "cpc": 0,
+          "difficulty": 57,
+          "competition": 0.02,
+          "intents": ["I"]
+        },
+        "sparkline": [90, 70, 70, 70, 70, 70, 70, 50, 50, 70, 70, 70],
+        "dataFound": true
+      },
+      {
+        "keyword": "respite care kansas city",
+        "cells": {
+          "volume": 70,
+          "cpc": 2.15,
+          "difficulty": 5,
+          "competition": 0.64,
+          "intents": ["I"]
+        },
+        "sparkline": [110, 90, 90, 90, 90, 90, 90, 70, 70, 70, 70, 70],
+        "dataFound": true
+      },
+      {
+        "keyword": "winter safety tips for seniors",
+        "cells": {
+          "volume": 50,
+          "cpc": 0,
+          "difficulty": 23,
+          "competition": 0,
+          "intents": ["I"]
+        },
+        "sparkline": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50],
+        "dataFound": true
+      },
+      {
+        "keyword": "elderly parents living alone",
+        "cells": {
+          "volume": 30,
+          "cpc": 0,
+          "difficulty": 6,
+          "competition": 0.05,
+          "intents": ["I"]
+        },
+        "sparkline": [50, 70, 50, 50, 50, 50, 50, 50, 50, 50, 50, 30],
+        "dataFound": true
+      },
+      {
+        "keyword": "winter safety for seniors",
+        "cells": {
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 21,
+          "competition": 0,
+          "intents": ["I"]
+        },
+        "sparkline": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20],
+        "dataFound": true
+      },
+      {
+        "keyword": "home care after hospital discharge",
+        "cells": {
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 9,
+          "competition": 0,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20],
+        "dataFound": true
+      },
+      {
+        "keyword": "companionship for seniors",
+        "cells": {
+          "volume": 20,
+          "cpc": 2.12,
+          "difficulty": 9,
+          "competition": 0.46,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [10, 10, 30, 10, 10, 10, 10, 10, 10, 30, 10, 20],
+        "dataFound": true
+      },
+      {
+        "keyword": "elderly loneliness",
+        "cells": {
+          "volume": 10,
+          "cpc": 0.06,
+          "difficulty": 61,
+          "competition": 0.1,
+          "intents": ["I"]
+        },
+        "sparkline": [10, 10, 10, 10, 10, 10, 10, 20, 10, 40, 10, 10],
+        "dataFound": true
+      },
+      {
+        "keyword": "holiday stress for caregivers",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      },
+      {
+        "keyword": "companion care kansas city",
+        "cells": {
+          "volume": 0,
+          "cpc": 0,
+          "difficulty": 5,
+          "competition": 0,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "dataFound": true
+      },
+      {
+        "keyword": "cold weather safety for seniors",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      }
+    ],
+    "notes": ["2 keyword(s) returned no data."],
+    "sparklineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ]
+  },
+  "expandedMetrics": {
+    "archetype": "keyword-table",
+    "title": "Keyword metrics — 10 keyword(s)",
+    "subtitle": "US",
+    "summary": "10 keyword(s), 5 with data (US). Volume 210–4,400.",
+    "columns": [
+      {
+        "key": "volume",
+        "label": "Volume",
+        "format": "integer"
+      },
+      {
+        "key": "cpc",
+        "label": "CPC",
+        "format": "currency"
+      },
+      {
+        "key": "difficulty",
+        "label": "Difficulty",
+        "format": "integer"
+      },
+      {
+        "key": "competition",
+        "label": "Competition",
+        "format": "decimal"
+      },
+      {
+        "key": "intents",
+        "label": "Intent",
+        "format": "intents"
+      }
+    ],
+    "rows": [
+      {
+        "keyword": "activities for seniors",
+        "cells": {
+          "volume": 4400,
+          "cpc": 0.36,
+          "difficulty": 62,
+          "competition": 0.32,
+          "intents": ["I"]
+        },
+        "sparkline": [
+          5400, 5400, 5400, 5400, 4400, 4400, 4400, 4400, 4400, 4400, 4400, 4400
+        ],
+        "dataFound": true
+      },
+      {
+        "keyword": "social activities for seniors",
+        "cells": {
+          "volume": 480,
+          "cpc": 0.61,
+          "difficulty": 32,
+          "competition": 0.16,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [590, 590, 10, 590, 10, 10, 10, 590, 590, 590, 480, 480],
+        "dataFound": true
+      },
+      {
+        "keyword": "indoor activities for seniors",
+        "cells": {
+          "volume": 390,
+          "cpc": 0.31,
+          "difficulty": 3,
+          "competition": 0.71,
+          "intents": ["I"]
+        },
+        "sparkline": [
+          390, 390, 390, 390, 390, 390, 390, 390, 390, 390, 390, 390
+        ],
+        "dataFound": true
+      },
+      {
+        "keyword": "senior companionship",
+        "cells": {
+          "volume": 270,
+          "cpc": 2.12,
+          "difficulty": 10,
+          "competition": 0.46,
+          "intents": ["L", "C"]
+        },
+        "sparkline": [50, 60, 50, 60, 180, 120, 210, 150, 180, 240, 320, 270],
+        "dataFound": true
+      },
+      {
+        "keyword": "activities for seniors at home",
+        "cells": {
+          "volume": 210,
+          "cpc": 0.25,
+          "difficulty": 12,
+          "competition": 0.95,
+          "intents": ["I"]
+        },
+        "sparkline": [
+          390, 320, 320, 320, 320, 260, 260, 210, 210, 210, 210, 210
+        ],
+        "dataFound": true
+      },
+      {
+        "keyword": "winter safety tips for seniors kansas city",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      },
+      {
+        "keyword": "winter activities for seniors kansas city",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      },
+      {
+        "keyword": "winter activities for seniors at home",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      },
+      {
+        "keyword": "lonely elderly parent",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      },
+      {
+        "keyword": "how to help elderly with loneliness",
+        "cells": {
+          "volume": null,
+          "cpc": null,
+          "difficulty": null,
+          "competition": null,
+          "intents": null
+        },
+        "sparkline": [],
+        "dataFound": false
+      }
+    ],
+    "notes": ["5 keyword(s) returned no data."],
+    "sparklineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ]
+  },
+  "related": {
+    "archetype": "keyword-table",
+    "title": "Related keywords for \"winter activities for seniors\"",
+    "subtitle": "US • 15 of 24",
+    "summary": "15 of 24 related keyword(s) for \"winter activities for seniors\" (US), ranked by topical relevance.",
+    "columns": [
+      {
+        "key": "relevance",
+        "label": "Relevance",
+        "format": "integer"
+      },
+      {
+        "key": "volume",
+        "label": "Volume",
+        "format": "integer"
+      },
+      {
+        "key": "cpc",
+        "label": "CPC",
+        "format": "currency"
+      },
+      {
+        "key": "difficulty",
+        "label": "Difficulty",
+        "format": "integer"
+      },
+      {
+        "key": "competition",
+        "label": "Competition",
+        "format": "decimal"
+      },
+      {
+        "key": "intents",
+        "label": "Intent",
+        "format": "intents"
+      },
+      {
+        "key": "serp_features",
+        "label": "SERP features",
+        "format": "serp_features"
+      }
+    ],
+    "rows": [
+      {
+        "keyword": "january activities for seniors",
+        "cells": {
+          "relevance": 61,
+          "volume": 140,
+          "cpc": 0,
+          "difficulty": 4,
+          "competition": 0.15,
+          "intents": ["I"],
+          "serp_features": [
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [
+          140, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140
+        ]
+      },
+      {
+        "keyword": "winter crafts for elderly",
+        "cells": {
+          "relevance": 7,
+          "volume": 140,
+          "cpc": 0.1,
+          "difficulty": 14,
+          "competition": 0.56,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "people_also_ask",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [
+          170, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140
+        ]
+      },
+      {
+        "keyword": "activities for january for seniors",
+        "cells": {
+          "relevance": 57,
+          "volume": 140,
+          "cpc": 0,
+          "difficulty": 5,
+          "competition": 0.15,
+          "intents": ["I"],
+          "serp_features": [
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [
+          140, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140, 140
+        ]
+      },
+      {
+        "keyword": "activities for november for seniors",
+        "cells": {
+          "relevance": 7,
+          "volume": 110,
+          "cpc": 0.32,
+          "difficulty": 11,
+          "competition": 0.27,
+          "intents": ["I"],
+          "serp_features": ["video", "images", "sge", "related_searches"]
+        },
+        "sparkline": [30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 110, 110]
+      },
+      {
+        "keyword": "january activities for adults",
+        "cells": {
+          "relevance": 18,
+          "volume": 90,
+          "cpc": 0,
+          "difficulty": 16,
+          "competition": 0.07,
+          "intents": ["I"],
+          "serp_features": [
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [110, 110, 90, 90, 90, 90, 90, 90, 90, 90, 90, 90]
+      },
+      {
+        "keyword": "december activities for seniors",
+        "cells": {
+          "relevance": 21,
+          "volume": 70,
+          "cpc": 0,
+          "difficulty": 5,
+          "competition": 0.3,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70]
+      },
+      {
+        "keyword": "winter activities for elderly",
+        "cells": {
+          "relevance": 105,
+          "volume": 70,
+          "cpc": 0,
+          "difficulty": 4,
+          "competition": 0.16,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70, 70]
+      },
+      {
+        "keyword": "winter group activities for adults",
+        "cells": {
+          "relevance": 7,
+          "volume": 40,
+          "cpc": 1.32,
+          "difficulty": 11,
+          "competition": 0.24,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "images",
+            "find_results_on",
+            "sge",
+            "related_searches",
+            "places_sites_products"
+          ]
+        },
+        "sparkline": [70, 70, 50, 50, 50, 50, 50, 40, 40, 40, 40, 40]
+      },
+      {
+        "keyword": "january activity ideas for seniors",
+        "cells": {
+          "relevance": 28,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 8,
+          "competition": 0,
+          "intents": ["I"],
+          "serp_features": [
+            "images",
+            "sge",
+            "related_searches",
+            "places_sites_products"
+          ]
+        },
+        "sparkline": [40, 40, 30, 30, 30, 30, 30, 30, 30, 30, 30, 20]
+      },
+      {
+        "keyword": "winter indoor games for adults",
+        "cells": {
+          "relevance": 8,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 5,
+          "competition": 0.91,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "people_also_ask",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+      },
+      {
+        "keyword": "january activities for nursing homes",
+        "cells": {
+          "relevance": 44,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 4,
+          "competition": 0,
+          "intents": ["I"],
+          "serp_features": [
+            "video",
+            "people_also_ask",
+            "images",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+      },
+      {
+        "keyword": "indoor winter games for adults",
+        "cells": {
+          "relevance": 6,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 4,
+          "competition": 0.91,
+          "intents": ["C"],
+          "serp_features": [
+            "featured_snippets",
+            "reviews",
+            "sitelinks",
+            "people_also_ask",
+            "images",
+            "shopping_results",
+            "sge",
+            "related_searches",
+            "places_sites_products"
+          ]
+        },
+        "sparkline": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+      },
+      {
+        "keyword": "winter activities for nursing home residents",
+        "cells": {
+          "relevance": 33,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 8,
+          "competition": 0,
+          "intents": ["I"],
+          "serp_features": [
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "image_in_block",
+            "places_sites_products"
+          ]
+        },
+        "sparkline": [10, 10, 20, 20, 20, 20, 20, 20, 20, 10, 10, 20]
+      },
+      {
+        "keyword": "january activity ideas seniors",
+        "cells": {
+          "relevance": 44,
+          "volume": 20,
+          "cpc": 0,
+          "difficulty": 5,
+          "competition": 0,
+          "intents": ["I"],
+          "serp_features": [
+            "reviews",
+            "video",
+            "people_also_ask",
+            "sge",
+            "related_searches"
+          ]
+        },
+        "sparkline": [40, 40, 30, 30, 30, 30, 30, 30, 30, 30, 30, 20]
+      },
+      {
+        "keyword": "easy winter crafts for elderly",
+        "cells": {
+          "relevance": 10,
+          "volume": 10,
+          "cpc": 0,
+          "difficulty": 11,
+          "competition": 0,
+          "intents": ["I"],
+          "serp_features": [
+            "people_also_ask",
+            "images",
+            "related_searches",
+            "image_in_block",
+            "places_sites_products"
+          ]
+        },
+        "sparkline": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+      }
+    ],
+    "total": 24,
+    "sparklineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ]
+  },
+  "engines": {
+    "data": [
+      {
+        "site_engine_id": 369592,
+        "search_engine_id": 200,
+        "region_id": 0,
+        "region_name": "Kansas City, Missouri, United States",
+        "lang_code": "en",
+        "merge_map": 0,
+        "business_name": null,
+        "phone": null,
+        "paid_results": 0,
+        "keyword_count": 50
+      },
+      {
+        "site_engine_id": 369595,
+        "search_engine_id": 1540,
+        "region_id": 0,
+        "region_name": "Kansas City, Missouri, United States",
+        "lang_code": "en",
+        "merge_map": 0,
+        "business_name": null,
+        "phone": null,
+        "paid_results": 0,
+        "keyword_count": 50
+      }
+    ]
+  },
+  "projectRankings": {
+    "data": [
+      {
+        "site_engine_id": 369592,
+        "keywords": [
+          {
+            "id": "16888834",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 25,
+                "depth": 100,
+                "change": -4,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Belton MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 136,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/",
+                "ascii_url": "https://blueriverhomecare.com/",
+                "date": "2026-11-16"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888840",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 40,
+                "depth": 100,
+                "change": 5,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Independence MO",
+            "group_id": 357514,
+            "volume": 50,
+            "competition": 0.42,
+            "suggested_bid": 2.2,
+            "cpc": 2.2,
+            "results": 135,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/independence-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/independence-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888792",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 126,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888819",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": -51,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 155,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888795",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA home care benefits Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 113,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888837",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Grandview MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 123,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888816",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 51,
+                "depth": 100,
+                "change": -1,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888822",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 43,
+                "depth": 100,
+                "change": 18,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 117,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-09-08"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888798",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA caregiver services Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 109,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888801",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care for veterans Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888813",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 131,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888831",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 16,
+                "depth": 100,
+                "change": 1,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Belton MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 131,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/contact/",
+                "ascii_url": "https://blueriverhomecare.com/contact/",
+                "date": "2026-11-25"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888804",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veteran caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 129,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888825",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 115,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-10-03"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888810",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA homemaker program Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 560000,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888807",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA homemaker home health aide Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 111,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888828",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 54,
+                "depth": 100,
+                "change": -16,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 116,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-09-08"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888714",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care services Kansas City",
+            "group_id": 357514,
+            "volume": 20,
+            "competition": 0.11,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 120,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888738",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "non medical home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 148,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888735",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 17,
+                "depth": 100,
+                "change": -3,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "non medical home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 141,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/home-care-vs-home-health-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/home-care-vs-home-health-kansas-city/",
+                "date": "2026-11-28"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888732",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "private duty home care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 138,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888729",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "private home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 140000000,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888726",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 23,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-28"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888723",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 19,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "caregivers Kansas City MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 138,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-12-02"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888720",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "elderly home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 139,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888717",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care agency Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 125,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888741",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "personal care services Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 292,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888711",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home senior care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 156,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888708",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior care Kansas City",
+            "group_id": 357514,
+            "volume": 70,
+            "competition": 0.81,
+            "suggested_bid": 3.53,
+            "cpc": 3.53,
+            "results": 127,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888705",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/",
+                "ascii_url": "https://blueriverhomecare.com/",
+                "date": "2026-11-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888702",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 90,
+            "competition": 0.89,
+            "suggested_bid": 3.54,
+            "cpc": 3.54,
+            "results": 131,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888699",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Kansas City",
+            "group_id": 357514,
+            "volume": 90,
+            "competition": 0.89,
+            "suggested_bid": 3.54,
+            "cpc": 3.54,
+            "results": 130,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888696",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 720,
+            "competition": 0.61,
+            "suggested_bid": 3.28,
+            "cpc": 3.28,
+            "results": 128,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888693",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Kansas City",
+            "group_id": 357514,
+            "volume": 720,
+            "competition": 0.61,
+            "suggested_bid": 3.28,
+            "cpc": 3.28,
+            "results": 132,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888789",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veterans home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 113,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888744",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "personal care at home Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 136,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888747",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 12,
+                "depth": 100,
+                "change": 14,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "companion care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 115,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-15"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888750",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior companion care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 122,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-15"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888753",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24 hour home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 130,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888756",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24/7 home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 125,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888759",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24 hour caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 151,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-12-02"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888762",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "overnight senior care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 124,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888765",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "live in caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 124,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888768",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "dementia home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888771",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "dementia care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0.71,
+            "suggested_bid": 11.72,
+            "cpc": 11.72,
+            "results": 107,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888774",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home dementia care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 156,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888777",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "Alzheimer's home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 153,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888780",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "Alzheimer's care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 107,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888783",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "memory care at home Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 139,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888786",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veteran home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          }
+        ]
+      },
+      {
+        "site_engine_id": 369595,
+        "keywords": [
+          {
+            "id": "16888834",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 7,
+                "depth": 100,
+                "change": 4,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Belton MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 136,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/",
+                "ascii_url": "https://blueriverhomecare.com/",
+                "date": "2026-11-25"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888840",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 33,
+                "depth": 100,
+                "change": 7,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Independence MO",
+            "group_id": 357514,
+            "volume": 50,
+            "competition": 0.42,
+            "suggested_bid": 2.2,
+            "cpc": 2.2,
+            "results": 135,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/independence-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/independence-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888792",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 126,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888819",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 155,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888795",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA home care benefits Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 113,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888837",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Grandview MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 123,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888816",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 38,
+                "depth": 100,
+                "change": -2,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888822",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 32,
+                "depth": 100,
+                "change": 3,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 117,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-09-09"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888798",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA caregiver services Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 109,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888801",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care for veterans Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888813",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Lee's Summit MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 131,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/lees-summit-mo/",
+                "date": "2026-09-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888831",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 18,
+                "depth": 100,
+                "change": -8,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Belton MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 131,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/",
+                "ascii_url": "https://blueriverhomecare.com/",
+                "date": "2026-12-03"
+              },
+              {
+                "url": "https://blueriverhomecare.com/contact/",
+                "ascii_url": "https://blueriverhomecare.com/contact/",
+                "date": "2026-12-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888804",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veteran caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 129,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888825",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 115,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-09-18"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888810",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA homemaker program Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 560000,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888807",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "VA homemaker home health aide Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 111,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888828",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 30,
+                "depth": 100,
+                "change": 5,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Raymore MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 116,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "ascii_url": "https://blueriverhomecare.com/service-areas/raytown-mo/",
+                "date": "2026-09-09"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888714",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care services Kansas City",
+            "group_id": 357514,
+            "volume": 20,
+            "competition": 0.11,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 120,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888738",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "non medical home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 148,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888735",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 14,
+                "depth": 100,
+                "change": 2,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "non medical home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 141,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/home-care-vs-home-health-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/home-care-vs-home-health-kansas-city/",
+                "date": "2026-11-15"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888732",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "private duty home care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 138,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888729",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "private home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 140000000,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888726",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-29"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888723",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 21,
+                "depth": 100,
+                "change": 79,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "caregivers Kansas City MO",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 138,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-12-04"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888720",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "elderly home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 139,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888717",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care agency Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 125,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888741",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "personal care services Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 292,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888711",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home senior care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 156,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888708",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior care Kansas City",
+            "group_id": 357514,
+            "volume": 70,
+            "competition": 0.81,
+            "suggested_bid": 3.53,
+            "cpc": 3.53,
+            "results": 127,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888705",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior home care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 137,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888702",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 90,
+            "competition": 0.89,
+            "suggested_bid": 3.54,
+            "cpc": 3.54,
+            "results": 131,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888699",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home care Kansas City",
+            "group_id": 357514,
+            "volume": 90,
+            "competition": 0.89,
+            "suggested_bid": 3.54,
+            "cpc": 3.54,
+            "results": 130,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888696",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Kansas City MO",
+            "group_id": 357514,
+            "volume": 720,
+            "competition": 0.61,
+            "suggested_bid": 3.28,
+            "cpc": 3.28,
+            "results": 128,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888693",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "home care Kansas City",
+            "group_id": 357514,
+            "volume": 720,
+            "competition": 0.61,
+            "suggested_bid": 3.28,
+            "cpc": 3.28,
+            "results": 132,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888789",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veterans home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 113,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888744",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "personal care at home Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 136,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888747",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": -76,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "companion care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 115,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-16"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888750",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "senior companion care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 122,
+            "landing_pages": [
+              {
+                "url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "ascii_url": "https://blueriverhomecare.com/resources/family-caregiver-relief-kansas-city/",
+                "date": "2026-11-16"
+              }
+            ],
+            "total_sum": 0
+          },
+          {
+            "id": "16888753",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24 hour home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 130,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888756",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24/7 home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 125,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888759",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "24 hour caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 151,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888762",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "overnight senior care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 124,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888765",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "live in caregiver Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 124,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888768",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "dementia home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888771",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "dementia care Kansas City",
+            "group_id": 357514,
+            "volume": 10,
+            "competition": 0.71,
+            "suggested_bid": 11.72,
+            "cpc": 11.72,
+            "results": 107,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888774",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "in home dementia care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 156,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888777",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "Alzheimer's home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 153,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888780",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "Alzheimer's care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 107,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888783",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "memory care at home Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 139,
+            "landing_pages": [],
+            "total_sum": 0
+          },
+          {
+            "id": "16888786",
+            "positions": [
+              {
+                "date": "2026-12-04",
+                "pos": 0,
+                "depth": 100,
+                "change": 0,
+                "price": 0,
+                "is_map": 0,
+                "map_position": 0,
+                "paid_position": 0
+              }
+            ],
+            "name": "veteran home care Kansas City",
+            "group_id": 357514,
+            "volume": 0,
+            "competition": 0,
+            "suggested_bid": 0,
+            "cpc": 0,
+            "results": 143,
+            "landing_pages": [],
+            "total_sum": 0
+          }
+        ]
+      }
+    ]
+  },
+  "serp": {
+    "request_metadata": {
+      "keyword": "indoor activities for seniors",
+      "device": "desktop",
+      "location_id": 54401,
+      "language_code": "en",
+      "tag": null,
+      "crawled_at": "2026-12-05 05:50:33",
+      "serp_url": "https://www.google.com/search?q=indoor+activities+for+seniors&hl=en&gl=US&sourceid=chrome&ie=UTF-8&uule=w+CAIQIFISCZeZ6a9e98CHEaJRqmrmJYVV&pws=0"
+    },
+    "summary": {
+      "total_results": 129,
+      "organic_items_count": 95,
+      "status": "success",
+      "SERP_features": [
+        "ai_overview",
+        "people_also_ask",
+        "related_searches",
+        "reviews",
+        "video",
+        "images"
+      ]
+    },
+    "items": [
+      {
+        "type": "organic",
+        "rank_absolute": 2,
+        "rank_group": 1,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.srgseniorliving.com",
+        "url": "https://www.srgseniorliving.com/blog/10-indoor-activities-for-seniors-to-help-beat-boredom/",
+        "title": "10 Indoor Activities For Seniors To Help Beat Boredom",
+        "description": "Discover the Variety of Craft Activities for Seniors · Knitting, crocheting or simple quilting squares · Painting with watercolors or acrylics · Adult coloring ...Read more",
+        "breadcrumb": "https://www.srgseniorliving.com › Blog",
+        "highlighted_terms": ["Knitting, crocheting or simple quilting squares"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 3,
+        "rank_group": 2,
+        "position": "center",
+        "serp_features": [],
+        "domain": "kohud.kendal.org",
+        "url": "https://kohud.kendal.org/blog/17-engaging-indoor-activities-for-seniors/",
+        "title": "17 Fun and Engaging Indoor Activities for Seniors",
+        "description": "Recreational Indoor Activities for Seniors · Table Tennis* · Chess, Mahjong, and Bridge Groups* · Board Games like Scrabble, Monopoly, and Clue · Card Games ...Read more",
+        "breadcrumb": "https://kohud.kendal.org › Blog",
+        "highlighted_terms": ["Table Tennis"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 5,
+        "rank_group": 3,
+        "position": "center",
+        "serp_features": [],
+        "domain": "charterofmurray.com",
+        "url": "https://charterofmurray.com/blog/indoor-activities-for-seniors/",
+        "title": "22 Indoor Activities for Seniors",
+        "description": "Aug 9, 2024 — Cozy Indoor Activities for Seniors · Reading and Book Clubs · Indoor Gardening · Watching Movies · Baking and Cooking. Trying out new recipes or ...Read more",
+        "breadcrumb": "https://charterofmurray.com › blog › indoor-activities-fo...",
+        "highlighted_terms": ["Reading and Book Clubs"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 6,
+        "rank_group": 4,
+        "position": "center",
+        "serp_features": [],
+        "domain": "kingstonresidenceofhickory.com",
+        "url": "https://kingstonresidenceofhickory.com/5-fun-indoor-activities-for-seniors/",
+        "title": "5 Fun Indoor Activities For Seniors | Kingston HealthCare",
+        "description": "Jul 22, 2025 — 5 Fun Indoor Activities · Arts & Crafts · Indoor Gardening · Book Clubs & Reading Groups · Indoor Fitness · Cooking & Baking. Cooking and baking ...Read more",
+        "breadcrumb": "https://kingstonresidenceofhickory.com › 5-fun-indoor-...",
+        "highlighted_terms": ["Arts & Crafts"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 7,
+        "rank_group": 5,
+        "position": "center",
+        "serp_features": [],
+        "domain": "seniorhomecompanions.com",
+        "url": "https://seniorhomecompanions.com/rainy-day-activities-for-seniors/",
+        "title": "Rainy Day Activities for Seniors – Fun Indoor Ideas",
+        "description": "May 16, 2024 — Board games, crafts, cooking, gardening, and virtual tours are excellent activities for seniors on rainy days. How can seniors stay active ...Read more",
+        "breadcrumb": "https://seniorhomecompanions.com › Blog",
+        "highlighted_terms": [
+          "Board games, crafts, cooking, gardening, and virtual tours"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 8,
+        "rank_group": 6,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.fairmontseniorliving.com",
+        "url": "https://www.fairmontseniorliving.com/winter-wellness-indoor-activities-for-seniors/",
+        "title": "A Guide to Indoor Winter Wellness Activities for Seniors",
+        "description": "From seated yoga and tai chi to indoor walking clubs, group movement classes support flexibility, balance, and strength while boosting mood. Group sessions also ...Read more",
+        "breadcrumb": "https://www.fairmontseniorliving.com › winter-wellness...",
+        "highlighted_terms": ["seated yoga and tai chi"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 9,
+        "rank_group": 7,
+        "position": "center",
+        "serp_features": [],
+        "domain": "norbellaseniorliving.com",
+        "url": "https://norbellaseniorliving.com/5-fun-indoor-activities-for-seniors/",
+        "title": "5 Fun Indoor Activities for Seniors - NorBella",
+        "description": "Dec 23, 2024 — Staying active and engaged is essential at every stage of life. For seniors, indoor activities such as crafts, gentle exercise, cooking, ...",
+        "breadcrumb": "https://norbellaseniorliving.com › Uncategorized",
+        "highlighted_terms": ["crafts, gentle exercise, cooking"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 10,
+        "rank_group": 8,
+        "position": "center",
+        "serp_features": [],
+        "domain": "peregrineathenaeum.com",
+        "url": "https://peregrineathenaeum.com/indoor-activities-for-seniors/",
+        "title": "Indoor Activities For Seniors - Peregrine Senior Living",
+        "description": "Discover fun indoor activities for seniors, including board games, indoor gardening, and chair exercises. Learn how to plan activities that enhance ...",
+        "breadcrumb": "https://peregrineathenaeum.com › Assisted Living",
+        "highlighted_terms": [
+          "board games, indoor gardening, and chair exercises"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 11,
+        "rank_group": 9,
+        "position": "center",
+        "serp_features": [],
+        "domain": "carepatrol.com",
+        "url": "https://carepatrol.com/nw-san-antonio-hill-country/fun-and-engaging-indoor-activities-for-seniors/",
+        "title": "Fun and Engaging Indoor Activities for Seniors",
+        "description": "Fun and Engaging Indoor Activities for Seniors · 1. Painting, Crafting, and Coloring · 2. Chair Yoga and Seated Tai Chi · 3. Listening to Records or Playing the ...Read more",
+        "breadcrumb": "https://carepatrol.com › nw-san-antonio-hill-country › f...",
+        "highlighted_terms": ["1. Painting, Crafting, and Coloring"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 13,
+        "rank_group": 10,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.agingcare.com",
+        "url": "https://www.agingcare.com/questions/indoor-activities-for-seniors-188647.htm",
+        "title": "Indoor activities for seniors. Any ideas?",
+        "description": "Oct 11, 2015 — My mom passed away in April 2015. In June, my father moved from TN to our home in Maine. He'll be 90 in a couple of weeks. Other than his hearing (2 ...",
+        "breadcrumb": "https://www.agingcare.com › ... › Questions"
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 14,
+        "rank_group": 11,
+        "position": "center",
+        "serp_features": [],
+        "domain": "the-seville.com",
+        "url": "https://the-seville.com/blog/indoor-activities-for-seniors/",
+        "title": "Indoor Activities for Seniors to Beat Boredom | The Seville",
+        "description": "Games are a great way to stimulate the mind and foster social connections. Board games such as chess and Scrabble, along with card games like bridge and ...Read more",
+        "breadcrumb": "https://the-seville.com › blog › indoor-activities-for-sen...",
+        "highlighted_terms": ["Board games such as chess and Scrabble"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 15,
+        "rank_group": 12,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.care.com",
+        "url": "https://www.care.com/c/engaging-indoor-activities-for-seniors/",
+        "title": "Indoor activities for seniors of all ability levels",
+        "description": "Jun 1, 2026 — Seniors with limited mobility or cognitive challenges can benefit from activities such as arts and crafts, storytelling, indoor gardening and at ...Read more",
+        "breadcrumb": "https://www.care.com › engaging-indoor-activities-for-s...",
+        "highlighted_terms": ["arts and crafts, storytelling, indoor gardening"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 16,
+        "rank_group": 13,
+        "position": "center",
+        "serp_features": [],
+        "domain": "woodbridgeplace.com",
+        "url": "https://woodbridgeplace.com/fun-indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors",
+        "description": "Nov 7, 2024 — Promote senior well-being and explore fun indoor activities like virtual travel tours, cooking classes, and board games with Woodbridge ...",
+        "breadcrumb": "https://woodbridgeplace.com › Health & Wellness",
+        "highlighted_terms": [
+          "virtual travel tours, cooking classes, and board games"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 17,
+        "rank_group": 14,
+        "position": "center",
+        "serp_features": ["reviews"],
+        "domain": "www.trucarehomecare.com",
+        "url": "https://www.trucarehomecare.com/10-stay-at-home-activity-ideas-for-seniors/",
+        "title": "Best Indoor Activities for Seniors to Stay Active at Home",
+        "description": "Jun 25, 2026 — Puzzles, matching games, trivia, and card games are excellent ways to keep the mind engaged. These activities stimulate areas of the brain ...Read more",
+        "breadcrumb": "https://www.trucarehomecare.com › 10-stay-at-home-acti...",
+        "highlighted_terms": [
+          "Puzzles, matching games, trivia, and card games"
+        ],
+        "review": {
+          "rating_value": 4.6,
+          "review_count": 142
+        }
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 18,
+        "rank_group": 15,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.abbeydelraysouth.com",
+        "url": "https://www.abbeydelraysouth.com/blog/indoor-activities-for-seniors/",
+        "title": "10 Indoor Activities for Seniors To Help Beat Boredom",
+        "description": "Explore New Senior Fitness Activities · Follow a chair yoga or stretching routine. · Use light hand weights or resistance bands. · Practice simple balance ...Read more",
+        "breadcrumb": "https://www.abbeydelraysouth.com › Blog",
+        "highlighted_terms": ["Follow a chair yoga or stretching routine"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 19,
+        "rank_group": 16,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.cottagegroveplace.com",
+        "url": "https://www.cottagegroveplace.com/indoor-activities-for-seniors/",
+        "title": "10+ Indoor Activities for Seniors To Help Beat Boredom",
+        "description": "Mar 13, 2025 — What Can Seniors Do When They Are Bored? · Do a Puzzle · Virtual Tours · Write Out Their Life Story · Learn or Practice a Language · Tend to an ...Read more",
+        "breadcrumb": "https://www.cottagegroveplace.com › Blog & News",
+        "highlighted_terms": ["Do a Puzzle"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 20,
+        "rank_group": 17,
+        "position": "center",
+        "serp_features": [],
+        "domain": "otterbein.org",
+        "url": "https://otterbein.org/blog/11-meaningful-activities-you-can-do-indoors-resources/",
+        "title": "11 Meaningful Indoor Activities for Seniors To Do at Home",
+        "description": "Jul 12, 2024 — Read or listen to a book · Look through photos or scrapbook · Set up a video call with loved ones · Practice a hobby · Take an online class ...Read more",
+        "breadcrumb": "https://otterbein.org › blog › 11-meaningful-activities-y...",
+        "highlighted_terms": ["Read or listen to a book"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 21,
+        "rank_group": 18,
+        "position": "center",
+        "serp_features": [],
+        "domain": "hilltopestatessl.seniorlivingnearme.com",
+        "url": "https://hilltopestatessl.seniorlivingnearme.com/blog/6-fun-indoor-activities-for-seniors",
+        "title": "6 Fun Indoor Activities For Seniors",
+        "description": "6 Fun Indoor Activities For Seniors · Try a Creative Hobby · Play Games and Puzzles · Cooking and Baking · Exercise and Movement · Gardening Indoors.Read more",
+        "breadcrumb": "https://hilltopestatessl.seniorlivingnearme.com › blog › 6...",
+        "highlighted_terms": ["Try a Creative Hobby"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 22,
+        "rank_group": 19,
+        "position": "center",
+        "serp_features": [],
+        "domain": "sterlingpointeseniorliving.com",
+        "url": "https://sterlingpointeseniorliving.com/10-fun-indoor-activities-for-seniors/",
+        "title": "10 Fun Indoor Activities for Seniors | Princeton, MN",
+        "description": "Feb 4, 2025 — 10 Fun Indoor Activities for Seniors · 1. Arts & Crafts · 2. Puzzle Games · 3. Chair Yoga or Stretching Exercises · 4. Cooking or Baking ...Read more",
+        "breadcrumb": "https://sterlingpointeseniorliving.com › Activities",
+        "highlighted_terms": ["1. Arts & Crafts"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 24,
+        "rank_group": 20,
+        "position": "center",
+        "serp_features": [],
+        "domain": "oakridgeseniorliving.com",
+        "url": "https://oakridgeseniorliving.com/5-indoor-activities-for-seniors/",
+        "title": "5 Indoor Activities for Seniors | Oak Ridge Senior Living",
+        "description": "Apr 30, 2025 — Jigsaw puzzles: Do them alone, with a friend, or with a grandchild. Card games: The possibilities are endless with just a deck of 52 cards ...Read more",
+        "breadcrumb": "https://oakridgeseniorliving.com › 5-indoor-activities-for...",
+        "highlighted_terms": ["Jigsaw puzzles"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 25,
+        "rank_group": 21,
+        "position": "center",
+        "serp_features": [],
+        "domain": "blog.thegoodmangroup.com",
+        "url": "https://blog.thegoodmangroup.com/indoor-activities-for-seniors",
+        "title": "Having Fun Inside: Creative Indoor Activities for Seniors",
+        "description": "Jul 7, 2021 — If you're looking for fun, creative indoor activities to do with your senior loved one, check out these ideas -- from painting to telling ...",
+        "breadcrumb": "https://blog.thegoodmangroup.com › indoor-activities-fo...",
+        "highlighted_terms": ["fun, creative indoor activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 26,
+        "rank_group": 22,
+        "position": "center",
+        "serp_features": [],
+        "domain": "mennonitevillage.org",
+        "url": "https://mennonitevillage.org/8-favorite-indoor-activities-for-seniors/",
+        "title": "8 Favorite Indoor Activities for Seniors",
+        "description": "Nov 15, 2023 — 8 Favorite Indoor Activities for Seniors · 1. Exercise · 2. Bake or cook · 3. Woodworking · 4. Arts or crafts · 5. Play games · 6. Podcast or ...Read more",
+        "breadcrumb": "https://mennonitevillage.org › 8-favorite-indoor-activiti...",
+        "highlighted_terms": ["1. Exercise"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 27,
+        "rank_group": 23,
+        "position": "center",
+        "serp_features": [],
+        "domain": "stellarliving.com",
+        "url": "https://stellarliving.com/indoor-activities-for-seniors/",
+        "title": "21 Indoor Activities for Seniors To Enjoy Year Round",
+        "description": "Apr 19, 2023 — The Most Fun Indoor Activities for Seniors All Year · Board Games · Yoga or Tai Chi · Read · Knitting or Crochet · Puzzles · Loom Weaving.Read more",
+        "breadcrumb": "https://stellarliving.com › Blog",
+        "highlighted_terms": ["Board Games"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 28,
+        "rank_group": 24,
+        "position": "center",
+        "serp_features": [],
+        "domain": "urbanaplaceseniorliving.com",
+        "url": "https://urbanaplaceseniorliving.com/5-fun-indoor-activities-for-seniors/",
+        "title": "5 Fun Indoor Activities for Seniors | Brooklyn Park, MN",
+        "description": "Feb 29, 2024 — Five Fun Activities for Seniors to Enjoy Indoors · Exercise · Board Games · Artistic Pursuits · Cooking & Baking · Reading or Watching Movies.Read more",
+        "breadcrumb": "https://urbanaplaceseniorliving.com › 5-fun-indoor-acti...",
+        "highlighted_terms": ["Exercise"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 29,
+        "rank_group": 25,
+        "position": "center",
+        "serp_features": [],
+        "domain": "aarondalebyrui.com",
+        "url": "https://aarondalebyrui.com/7-fun-indoor-activities-for-seniors/",
+        "title": "7 Fun Indoor Activities for Seniors | Springfield",
+        "description": "Feb 26, 2025 — Indoor Activity Ideas for Seniors · Chair Yoga & Gentle Stretching · Indoor Gardening & Plant Care · Board Games & Puzzles · Arts & Crafts.Read more",
+        "breadcrumb": "https://aarondalebyrui.com › Healthy Aging",
+        "highlighted_terms": ["Chair Yoga & Gentle Stretching"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 30,
+        "rank_group": 26,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.nccap.org",
+        "url": "https://www.nccap.org/assets/docs/101%20ideas%20for%20in%20room.pdf",
+        "title": "101 Ideas for In-Room & 1-to-1 Activity Programs",
+        "description": "Update on family and friends: talk about family photos, received mail. 2. Reminiscing, using reminiscing cards, magazines, photos.Read more",
+        "breadcrumb": "https://www.nccap.org › assets › docs"
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 31,
+        "rank_group": 27,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.goldencarers.com",
+        "url": "https://www.goldencarers.com/activities",
+        "title": "Activities for Seniors and the Elderly: Printable Ideas",
+        "description": "These are our activities for seniors, sorted into categories: games, quizzes, word games, crafts, exercise, music, theme days and every month of the year.Read more",
+        "breadcrumb": "https://www.goldencarers.com › activities",
+        "highlighted_terms": [
+          "games, quizzes, word games, crafts, exercise, music, theme days"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 32,
+        "rank_group": 28,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.pinterest.com",
+        "url": "https://www.pinterest.com/pin/251779435413565556/",
+        "title": "Adorable Game Idea for Seniors - Senior Living",
+        "description": "If you're looking for indoor activities to engage your senior loved ones, look no further. Discover more creative ideas to keep them active ...",
+        "breadcrumb": "https://www.pinterest.com · Mar 25, 2025",
+        "highlighted_terms": [
+          "indoor activities to engage your senior loved ones"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 33,
+        "rank_group": 29,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.judsonmeadowsassistedliving.com",
+        "url": "https://www.judsonmeadowsassistedliving.com/blog/indoor-winter-activities-seniors/",
+        "title": "Indoor Winter Activities for Seniors",
+        "description": "Feb 7, 2024 — Traditional or chair yoga, Tai Chi, and other stretching and flexibility-focused activities can help ease muscle aches and keep joints limber.Read more",
+        "breadcrumb": "https://www.judsonmeadowsassistedliving.com › blog",
+        "highlighted_terms": ["activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 35,
+        "rank_group": 30,
+        "position": "center",
+        "serp_features": [],
+        "domain": "storypoint.com",
+        "url": "https://storypoint.com/resources/health-wellness/indoor-activities-for-seniors/",
+        "title": "Indoor Activities For Seniors: 25 Engaging And Enriching ...",
+        "description": "25 Unique Indoor Activities For Seniors · 1. Read Books And Magazines · 2. Play Card Games · 3. Arts And Crafts · 4. Indoor Gardening · 5. Watch Classic Movies.Read more",
+        "breadcrumb": "https://storypoint.com › Resources",
+        "highlighted_terms": ["1. Read Books And Magazines"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 36,
+        "rank_group": 31,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=YX-7j_kDh2g",
+        "title": "Top 5 Indoor Activities for Seniors with Dementia (For Free)",
+        "description": "Download 2 FREE dementia cheatsheets: https://dementiasucces... 1- Activities Ideas 2-What to say/do for specific challenging behaviors ...",
+        "breadcrumb": "36.3K+ views  ·  6 years ago",
+        "highlighted_terms": ["Activities Ideas"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 37,
+        "rank_group": 32,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.havenhealthaz.com",
+        "url": "https://www.havenhealthaz.com/blog/fun-indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors | Haven Health",
+        "description": "Mar 3, 2026 — Activities such as karaoke or movie nights, charades, and bingo are all great ways for seniors to connect with each other and their neighbors in ...Read more",
+        "breadcrumb": "https://www.havenhealthaz.com › blog › fun-indoor-act...",
+        "highlighted_terms": ["karaoke or movie nights, charades, and bingo"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 38,
+        "rank_group": 33,
+        "position": "center",
+        "serp_features": [],
+        "domain": "meadowcrestlife.com",
+        "url": "https://meadowcrestlife.com/indoor-physical-activity-ideas-for-seniors/",
+        "title": "Indoor Physical Activity Ideas for Seniors",
+        "description": "Mar 26, 2025 — 6 Engaging Indoor Physical Activity Ideas for Seniors · 1. Dance Classes · 2. Strength Training with Light Weights · 3. Yoga or Tai Chi · 4.Read more",
+        "breadcrumb": "https://meadowcrestlife.com › indoor-physical-activity-i...",
+        "highlighted_terms": ["1. Dance Classes"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 39,
+        "rank_group": 34,
+        "position": "center",
+        "serp_features": [],
+        "domain": "bentleyatparagonvillage.com",
+        "url": "https://bentleyatparagonvillage.com/indoor-physical-activity-ideas-for-seniors/",
+        "title": "Indoor Physical Activity Ideas for Seniors",
+        "description": "Feb 26, 2025 — Fun & Engaging Indoor Activities for Seniors · 1. Board Games & Puzzles · 2. Indoor Gardening · 3. Creative Arts & Crafts · 4. Virtual Tours & ...Read more",
+        "breadcrumb": "https://bentleyatparagonvillage.com › indoor-physical-a...",
+        "highlighted_terms": ["Board Games & Puzzles"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 41,
+        "rank_group": 35,
+        "position": "center",
+        "serp_features": [],
+        "domain": "abbotscare.com",
+        "url": "https://abbotscare.com/blog/indoor-activities-for-elderly-people-this-winter/",
+        "title": "Indoor Activities for Elderly People this Winter",
+        "description": "Gentle Exercises to Boost Energy and Well-Being · Chair Yoga or Tai Chi · Music and Movement · Indoor Walking and Stretches. Structured indoor walking routines ...Read more",
+        "breadcrumb": "https://abbotscare.com › News",
+        "highlighted_terms": ["Gentle Exercises to Boost Energy and Well-Being"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 42,
+        "rank_group": 36,
+        "position": "center",
+        "serp_features": [],
+        "domain": "seacarehomecare.com",
+        "url": "https://seacarehomecare.com/7-fun-indoor-activities-for-seniors-and-caregivers-to-enjoy/",
+        "title": "7 Fun Indoor Activities for Seniors and Caregivers to Enjoy",
+        "description": "7 Fun Indoor Activities for Seniors and Caregivers to Enjoy · 1. Complete a Puzzle · 2. Watch Old Home Movies · 3. Learn a Skill Together · 4. Swap Stories · 5.Read more",
+        "breadcrumb": "https://seacarehomecare.com › 7-fun-indoor-activities-f...",
+        "highlighted_terms": ["1. Complete a Puzzle"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 43,
+        "rank_group": 37,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.seniorsguide.com",
+        "url": "https://www.seniorsguide.com/lifestyle/10-creative-indoor-activities-for-seniors/",
+        "title": "10 Creative Indoor Activities for Seniors",
+        "description": "Dec 3, 2024 — Indoor activities for seniors · 1. Host a themed movie party · 2. Create a memory jar · 3. Explore the world from your couch · 4. Organize a ...Read more",
+        "breadcrumb": "https://www.seniorsguide.com › Lifestyle",
+        "highlighted_terms": ["1. Host a themed movie party"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 44,
+        "rank_group": 38,
+        "position": "center",
+        "serp_features": [],
+        "domain": "inspiredlivingatocoee.com",
+        "url": "https://inspiredlivingatocoee.com/12-fun-indoor-activities-for-seniors/",
+        "title": "12 Fun Indoor Activities for Seniors",
+        "description": "Nov 30, 2025 — Arts and Crafts · Painting or drawing · Knitting, crocheting, or quilting · Scrapbooking or creating photo albums. Puzzles and Brain Games.Read more",
+        "breadcrumb": "https://inspiredlivingatocoee.com › Lifestyle",
+        "highlighted_terms": ["Arts and Crafts"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 46,
+        "rank_group": 39,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.boomergifts.com",
+        "url": "https://www.boomergifts.com/blogs/news/indoor-activities-for-seniors",
+        "title": "15 Indoor Activities for Seniors to Enjoy (2026) - Boomer Gifts",
+        "description": "Sep 24, 2026 — Discover 15 indoor activities for seniors, including crafts, games, puzzles, gardening, baking, reading, yoga, exercise, music, ...",
+        "breadcrumb": "https://www.boomergifts.com › News",
+        "highlighted_terms": [
+          "crafts, games, puzzles, gardening, baking, reading, yoga, exercise, music"
+        ]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 47,
+        "rank_group": 40,
+        "position": "center",
+        "serp_features": [],
+        "domain": "salmonhealth.com",
+        "url": "https://salmonhealth.com/blog/indoor-fun-for-older-adults-10-ideas/",
+        "title": "Fun Indoor Activities for Older Adults",
+        "description": "Mar 11, 2021 — Fun Indoor Activities for Older Adults · 1. Tai Chi and Yoga · 2. Board Games, Cards, and Puzzles · 3. Arts and Crafts · 4. Knitting and ...Read more",
+        "breadcrumb": "https://salmonhealth.com › blog › indoor-fun-for-older...",
+        "highlighted_terms": ["1. Tai Chi and Yoga"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 48,
+        "rank_group": 41,
+        "position": "center",
+        "serp_features": [],
+        "domain": "thehallmark.org",
+        "url": "https://thehallmark.org/blog/indoor-activities-for-seniors/",
+        "title": "Indoor Activities for Seniors to Help Beat Boredom",
+        "description": "These include classic favorites like Solitaire, Mahjong, crossword puzzles, Wordle, Sudoku, and jigsaw puzzles. Multiplayer games like Scrabble, Chess.com, or ...Read more",
+        "breadcrumb": "https://thehallmark.org › blog › indoor-activities-for-se..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 49,
+        "rank_group": 42,
+        "position": "center",
+        "serp_features": [],
+        "domain": "parsonshousecypress.com",
+        "url": "https://parsonshousecypress.com/fun-indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors",
+        "description": "Mar 5, 2025 — Fun & Engaging Indoor Activities for Seniors · Virtual Travel Experiences · Chair Yoga & Stretching Routines · Arts & Crafts Projects · Movie or ...Read more",
+        "breadcrumb": "https://parsonshousecypress.com › fun-indoor-activities...",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 50,
+        "rank_group": 43,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.georgetownhomecare.com",
+        "url": "https://www.georgetownhomecare.com/7-fun-engaging-indoor-senior-activities/",
+        "title": "7 Fun & Engaging Indoor Senior Activities",
+        "description": "Sep 15, 2020 — 7 Indoor Senior Activities · 1. Chair yoga · 2. Dance in the living room (or kitchen or bedroom) · 3. Exercise with a walker · 4. Join a book club.Read more",
+        "breadcrumb": "https://www.georgetownhomecare.com › 7-fun-engagin...",
+        "highlighted_terms": ["Indoor Senior Activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 52,
+        "rank_group": 44,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.cvsliving.com",
+        "url": "https://www.cvsliving.com/blog/best-things-for-seniors-to-do-on-a-rainy-day/",
+        "title": "Best Things for Seniors to Do on a Rainy Day",
+        "description": "Nov 29, 2022 — Even a simple indoor scavenger hunt is fun for all ages! Exercising the brain is always a worthwhile endeavor in addition to old fashioned fun.Read more",
+        "breadcrumb": "https://www.cvsliving.com › blog › best-things-for-seni...",
+        "highlighted_terms": ["indoor"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 53,
+        "rank_group": 45,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=kuNXfGvBkBc",
+        "title": "9 Awesome Activities for Seniors with Limited Mobility",
+        "description": "9 Fun & Engaging Activities for Seniors with Limited Mobility. Staying active and engaged is vital for well-being, even when mobility is ...",
+        "breadcrumb": "1.1K+ views  ·  1 year ago",
+        "highlighted_terms": ["Fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 54,
+        "rank_group": 46,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.ssww.com",
+        "url": "https://www.ssww.com/blog/indoor-activity-ideas-for-senior-residents/",
+        "title": "Indoor Activity Ideas for Senior Residents - S&S Blog",
+        "description": "Feb 15, 2018 — Tap into your residents' creativity by using fun art projects. Set up several colorful art activities, like making quote collages, which ...Read more",
+        "breadcrumb": "https://www.ssww.com › ... › Blog › Seasonal Activities",
+        "highlighted_terms": ["fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 55,
+        "rank_group": 47,
+        "position": "center",
+        "serp_features": [],
+        "domain": "newagecare.co.uk",
+        "url": "https://newagecare.co.uk/engaging-indoor-activities-for-the-elderly/",
+        "title": "Engaging Indoor Activities for the Elderly",
+        "description": "8 Engaging and Fun Indoor Activities · Cooking and Baking · Arts and Crafts · Indoor gardening · Games · Puzzles · Indoor Exercise · Armchair Travel · Music.Read more",
+        "breadcrumb": "https://newagecare.co.uk › engaging-indoor-activities-f...",
+        "highlighted_terms": ["Fun Indoor Activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 57,
+        "rank_group": 48,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.agespace.org",
+        "url": "https://www.agespace.org/real-life/winter-activities",
+        "title": "50 Things To Do in the Winter",
+        "description": "Creative activities · 1. Get crafty · 2. Cook something new · 3. Knit! · 4. Write a letter · 5. Recreate film or TV moments · 6. Get arty · 7. Write a poem · 8. Create ...Read more",
+        "breadcrumb": "https://www.agespace.org › Daily Life",
+        "highlighted_terms": ["activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 58,
+        "rank_group": 49,
+        "position": "center",
+        "serp_features": [],
+        "domain": "dementiasuccesspath.com",
+        "url": "https://dementiasuccesspath.com/meaningful-activities/blog-post-title-one-j3g66",
+        "title": "Top 5 Indoor Activities for Seniors with Dementia (For Free)",
+        "description": "Jun 5, 2020 — Top 5 Indoor Activities for Seniors with Dementia (For Free) · Music Listening · Karaoke · Dancing · Clapping or tapping a foot. Activity 3: ...Read more",
+        "breadcrumb": "https://dementiasuccesspath.com › meaningful-activities",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 59,
+        "rank_group": 50,
+        "position": "center",
+        "serp_features": [],
+        "domain": "caregivingforkin.com",
+        "url": "https://caregivingforkin.com/best-indoor-activities-for-senior-citizens/",
+        "title": "42+ Best Indoor Activities for Senior Citizens - Caregiving for Kin",
+        "description": "Apr 1, 2026 — It's easy to plan fun activities indoor with senior citizens if you understand how important it is to them. Mix it up with some physical ...Read more",
+        "breadcrumb": "https://caregivingforkin.com › best-indoor-activities-for-...",
+        "highlighted_terms": ["fun activities indoor"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 60,
+        "rank_group": 51,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.newcenturyhc.com",
+        "url": "https://www.newcenturyhc.com/indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors",
+        "description": "Nov 4, 2026 — Seated exercise videos, walking laps of a long hallway, dancing to a favorite record, and carrying laundry all keep the body moving indoors.Read more",
+        "breadcrumb": "https://www.newcenturyhc.com › Uncategorized"
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 61,
+        "rank_group": 52,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.elderly-homecare.com",
+        "url": "https://www.elderly-homecare.com/best-indoor-activities-for-seniors/",
+        "title": "Best Indoor Activities for Seniors | Elderly Care Blog",
+        "description": "Oct 18, 2022 — You and your caregiver can play board games such as chess or domino or if you are alone, you can always go to a local senior center or park ...Read more",
+        "breadcrumb": "https://www.elderly-homecare.com › Blog",
+        "highlighted_terms": ["senior"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 62,
+        "rank_group": 53,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.charterfredericksburg.com",
+        "url": "https://www.charterfredericksburg.com/blog/indoor-activities-for-seniors/",
+        "title": "22 Indoor Activities For Seniors",
+        "description": "Aug 9, 2024 — Artistic Indoor Activities for Seniors · Painting and Drawing · Crafting · Music and Singing · Photography · Pottery and Sculpting · Adult ...Read more",
+        "breadcrumb": "https://www.charterfredericksburg.com › blog › indoor...",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 63,
+        "rank_group": 54,
+        "position": "center",
+        "serp_features": [],
+        "domain": "stoneridgelcs.com",
+        "url": "https://stoneridgelcs.com/blog/indoor-activities-for-seniors/",
+        "title": "17 Engaging & Entertaining Indoor Activities for Seniors",
+        "description": "Nov 27, 2023 — Artistic Indoor Activities for Seniors · 1. Knitting · 2. Woodworking · 3. Quilting · 4. Book Club · 5. Chorus · 6. Creative Arts Studio · 7.Read more",
+        "breadcrumb": "https://stoneridgelcs.com › Blog",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 64,
+        "rank_group": 55,
+        "position": "center",
+        "serp_features": [],
+        "domain": "meadowviewassisted.com",
+        "url": "https://meadowviewassisted.com/fun-indoor-activities-for-seniors/",
+        "title": "17 Fun Indoor Activities For Seniors | Clinton",
+        "description": "Oct 17, 2023 — Hobbies like arts and crafts, writing, cooking, yoga, dancing, and online browsing can all provide both physical and mental stimulation. These ...Read more",
+        "breadcrumb": "https://meadowviewassisted.com › fun-indoor-activities-..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 66,
+        "rank_group": 56,
+        "position": "center",
+        "serp_features": [],
+        "domain": "globalonehomecare.com",
+        "url": "https://globalonehomecare.com/indoor-activities-for-seniors/",
+        "title": "25 Super Fun And Creative Indoor Activities For Seniors",
+        "description": "Classic Indoor Activities · 1. Board Games: Scrabble, Chess, Monopoly · 2. Card Games: Bridge, Poker, Rummy · 3. Jigsaw Puzzles: From Simple to Complex Designs.Read more",
+        "breadcrumb": "https://globalonehomecare.com › indoor-activities-for-se...",
+        "highlighted_terms": ["Indoor Activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 68,
+        "rank_group": 57,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.superiorseniorcare.com",
+        "url": "https://www.superiorseniorcare.com/fun-indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors",
+        "description": "Jun 29, 2023 — Word searches, word scrambles, puzzles, sudoku, crosswords, and memory games are fun games to pass the time by yourself. These types of games ...Read more",
+        "breadcrumb": "https://www.superiorseniorcare.com › fun-indoor-activi...",
+        "highlighted_terms": ["fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 69,
+        "rank_group": 58,
+        "position": "center",
+        "serp_features": [],
+        "domain": "bucknercalderwoods.org",
+        "url": "https://bucknercalderwoods.org/news-blog/indoor-recreational-activities-for-seniors/",
+        "title": "10 Indoor Recreational Activities for Seniors",
+        "description": "Apr 17, 2023 — 10 Indoor Recreational Activities for Seniors · 1. Chair Exercises · 2. Tai Chi · 3. Yoga · 4. Brain Games · 5. Music Activities · 6. Arts and ...Read more",
+        "breadcrumb": "https://bucknercalderwoods.org › Blog",
+        "highlighted_terms": ["Indoor"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 70,
+        "rank_group": 59,
+        "position": "center",
+        "serp_features": [],
+        "domain": "bethesdahealth.org",
+        "url": "https://bethesdahealth.org/blog/7-indoor-activities-for-seniors-and-caregivers-to-enjoy-together/",
+        "title": "7 Indoor Activities for Seniors and Caregivers to Enjoy ...",
+        "description": "Apr 9, 2020 — Top Indoor Activities for Seniors: · 1. Board and Card Games · 2. Video Games · 3. Hobbies, Crafts, and Skills · 4. Games and Puzzles · 5.Read more",
+        "breadcrumb": "https://bethesdahealth.org › Caregiver Tips",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 71,
+        "rank_group": 60,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.pinterest.com",
+        "url": "https://www.pinterest.com/ideas/indoor-activities-for-seniors/941098042370/",
+        "title": "Indoor Activities for Seniors",
+        "description": "Looking for ways to keep the seniors in your household engaged and entertained? We'.",
+        "breadcrumb": "https://www.pinterest.com · Oct 28, 2023",
+        "highlighted_terms": ["seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 72,
+        "rank_group": 61,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.presbyterianliving.org",
+        "url": "https://www.presbyterianliving.org/blog/7-fun-indoor-activities-for-seniors/",
+        "title": "Explore 7 Indoor Activities for Seniors | Westminster Place",
+        "description": "Enjoy a Warm Winter Full of Fun · 1. Board and Card Games · 2. Indoor Gardening · 3. Cooking and Baking · 4. Word Searches and Puzzles · 5. Arts and Crafts · 6.Read more",
+        "breadcrumb": "https://www.presbyterianliving.org › blog › 7-fun-indo...",
+        "highlighted_terms": ["Fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 73,
+        "rank_group": 62,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.closingthegap.ca",
+        "url": "https://www.closingthegap.ca/5-fun-indoor-activities-for-seniors/",
+        "title": "5 Fun Indoor Activities for Seniors",
+        "description": "Feb 28, 2020 — 5 Fun Indoor Activities for Seniors · 1. Animal Therapy · 2. Arts and Crafts · 3. Games · 4. Exercises · 5. Cooking. If you love to eat or ...Read more",
+        "breadcrumb": "https://www.closingthegap.ca › Blog",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 74,
+        "rank_group": 63,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.serenity-senior-care.com",
+        "url": "https://www.serenity-senior-care.com/indoor-activities-for-seniors",
+        "title": "The Indoor Activities for Seniors – A Listing of Fun ...",
+        "description": "Feb 25, 2022 — Watching TV is one of the most popular indoor activities that seniors enjoy. It can be a relaxing process that benefits your health and your ...Read more",
+        "breadcrumb": "https://www.serenity-senior-care.com › Blog",
+        "highlighted_terms": ["indoor activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 75,
+        "rank_group": 64,
+        "position": "center",
+        "serp_features": [],
+        "domain": "caringhealthcaresc.com",
+        "url": "https://caringhealthcaresc.com/blog/lets-get-physical-5-indoor-activities-for-seniors/",
+        "title": "Let's Get Physical: 5 Indoor Activities for Seniors",
+        "description": "Feb 28, 2021 — 1. Walking · Improved cardiovascular health. · Stronger bones, joints, and muscles. · Maintenance of a robust immune system. · Better sleep ...Read more",
+        "breadcrumb": "https://caringhealthcaresc.com › blog › lets-get-physical..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 77,
+        "rank_group": 65,
+        "position": "center",
+        "serp_features": [],
+        "domain": "karmacare.com",
+        "url": "https://karmacare.com/discover-the-best-indoor-recreational-activities-for-seniors/",
+        "title": "Best Indoor Recreational Crafts & Games for Seniors",
+        "description": "An indoor recreation center often features spaces dedicated to activities like Sudoku, crossword puzzles, or chess, which can significantly improve cognitive ...Read more",
+        "breadcrumb": "https://karmacare.com › discover-the-best-indoor-recrea...",
+        "highlighted_terms": ["indoor"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 79,
+        "rank_group": 66,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.griswoldcare.com",
+        "url": "https://www.griswoldcare.com/blog/7-indoor-activities-for-seniors-at-home/",
+        "title": "7 Indoor Activities for Seniors at Home",
+        "description": "Jul 4, 2024 — Yoga and tai chi are great activities for the elderly at home to keep them moving. Exercising can help increase balance and mobility and prevent ...Read more",
+        "breadcrumb": "https://www.griswoldcare.com › blog › 7-indoor-activit...",
+        "highlighted_terms": ["activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 80,
+        "rank_group": 67,
+        "position": "center",
+        "serp_features": [],
+        "domain": "californiamobility.com",
+        "url": "https://californiamobility.com/22-indoor-activities-for-seniors/",
+        "title": "22 Fun Indoor Activities for Seniors",
+        "description": "Apr 2, 2026 — 22 Indoor Activities for Seniors · 1. Exercise · 2. Skype with Loved Ones · 3. Organize Photographs · 4. Engage with Others on Social Media · 5.Read more",
+        "breadcrumb": "https://californiamobility.com › 22-indoor-activities-for-s...",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 81,
+        "rank_group": 68,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=9CVh0nfTL0Q",
+        "title": "20 Fun and Engaging Activities for Older People Who Live Alone",
+        "description": "this video, we explore fun and engaging activities for seniors to stay active, social, and mentally sharp. From hobbies for older adults to ...",
+        "breadcrumb": "11.2K+ views  ·  1 year ago",
+        "highlighted_terms": ["fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 82,
+        "rank_group": 69,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.homecareassistancephiladelphia.com",
+        "url": "https://www.homecareassistancephiladelphia.com/indoor-activities-for-seniors/",
+        "title": "6 Indoor Activities for Seniors to Enjoy [Infographic]",
+        "description": "May 24, 2019 — For seniors, doing fun activities isn't limited to going outdoors. There are plenty of exciting indoor activities that are perfect for aging ...",
+        "breadcrumb": "https://www.homecareassistancephiladelphia.com › indo...",
+        "highlighted_terms": ["seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 83,
+        "rank_group": 70,
+        "position": "center",
+        "serp_features": [],
+        "domain": "better5.com",
+        "url": "https://better5.com/indoor-activities-for-seniors-12-fun-ideas-at-home",
+        "title": "Indoor Activities for Seniors: 12 Fun Ideas at Home - Better5",
+        "description": "Oct 1, 2026 — The mental payoff is just as real. Games, hobbies, and gentle exercise all release feel-good chemistry, ease anxiety, and give the day structure ...Read more",
+        "breadcrumb": "https://better5.com › general"
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 84,
+        "rank_group": 71,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.liveatwhitestone.org",
+        "url": "https://www.liveatwhitestone.org/news/indoors-activities-for-seniors/",
+        "title": "19 Fun & Engaging Indoor Activities for Seniors",
+        "description": "Dec 7, 2023 — 19 Fun & Engaging Indoor Activities for Seniors · 1. Board Games · 2. Card Games · 3. Puzzle Time · 4. Art and Craft · 5. Indoor Gardening · 6.Read more",
+        "breadcrumb": "https://www.liveatwhitestone.org › news › indoors-activ...",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 85,
+        "rank_group": 72,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.metrohh.com",
+        "url": "https://www.metrohh.com/fun-indoor-activities-for-seniors/",
+        "title": "Fun Indoor Activities for Seniors",
+        "description": "Sep 6, 2021 — There are millions of board games accessible to people of all ages and help keep minds sharp. The classics, like Scrabble, Life, and Clue, are ...Read more",
+        "breadcrumb": "https://www.metrohh.com › News & Events"
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 86,
+        "rank_group": 73,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.pinterest.com",
+        "url": "https://www.pinterest.com/pin/70437489728997/",
+        "title": "Get Moving with These Seniors' Low-Mobility Games!",
+        "description": "... Senior citizen activities games, Elderly games, Activities for senior citizens. ... Indoor Activities For Seniors · Activities Nursing Home Ideas.",
+        "breadcrumb": "https://www.pinterest.com · Feb 11, 2025",
+        "highlighted_terms": ["Indoor Activities For Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 87,
+        "rank_group": 74,
+        "position": "center",
+        "serp_features": [],
+        "domain": "tailoredhomecareinc.com",
+        "url": "https://tailoredhomecareinc.com/6-great-indoor-activities-for-seniors/",
+        "title": "6 Great Indoor Activities for Seniors",
+        "description": "Jul 17, 2020 — A trivia game, bingo, or a board game can enhance mental acuity while also promoting socializing. Hold a trivia night with a decade-specific ...Read more",
+        "breadcrumb": "https://tailoredhomecareinc.com › 6-great-indoor-activiti..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 88,
+        "rank_group": 75,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.agedcareguide.com.au",
+        "url": "https://www.agedcareguide.com.au/information/indoor-activities-for-seniors-on-rainy-days",
+        "title": "Indoor activities for seniors on rainy days",
+        "description": "Jun 30, 2022 — Indoor activities for seniors on rainy days · Exercise · Arts and craft · Brain teasers · Try a new recipe · Spend quality time with family and ...Read more",
+        "breadcrumb": "https://www.agedcareguide.com.au › information › indo...",
+        "highlighted_terms": ["Indoor activities for seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 90,
+        "rank_group": 76,
+        "position": "center",
+        "serp_features": [],
+        "domain": "saferathome.com",
+        "url": "https://saferathome.com/12-fun-engaging-indoor-activities-for-seniors/",
+        "title": "12 Fun & Engaging Indoor Activities for Seniors - Safer at Home",
+        "description": "No information is available for this page.",
+        "breadcrumb": "https://saferathome.com › 12-fun-engaging-indoor-activi..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 91,
+        "rank_group": 77,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.standardsunrisefoundation.org",
+        "url": "https://www.standardsunrisefoundation.org/post/top-5-indoor-activities-for-senior-citizens-to-stay-engaged",
+        "title": "Top 5 Indoor Activities for Senior Citizens to Stay Engaged",
+        "description": "Sep 26, 2025 — Best 5 Indoor Activities for Senior Citizens · 1. Light physical activities and movement. · 2. Creative Hobbies and Arts · 3. Brain Boosters and ...Read more",
+        "breadcrumb": "https://www.standardsunrisefoundation.org › post › top...",
+        "highlighted_terms": ["Indoor Activities for Senior"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 92,
+        "rank_group": 78,
+        "position": "center",
+        "serp_features": [],
+        "domain": "westmontliving.com",
+        "url": "https://westmontliving.com/blog/westmont-of-santa-barbara/activities/7-indoor-games-for-adults-and-caregivers-to-enjoy/",
+        "title": "7 Indoor Games for Adults and Caregivers to Enjoy",
+        "description": "Jan 13, 2026 — Fun activities for seniors encompass a diverse range of mental, physical, and social pursuits. Arts and crafts, gardening, and book clubs ...Read more",
+        "breadcrumb": "https://westmontliving.com › Activities",
+        "highlighted_terms": ["Fun activities for seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 93,
+        "rank_group": 79,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.facebook.com",
+        "url": "https://www.facebook.com/LADbible/videos/care-home-residents-play-all-kinds-of-fun-creative-games/856028385476300/",
+        "title": "Creative Games for Residents at This Care Home | LADbible",
+        "description": "An elderly man in a navy and white striped polo shirt dances with an elderly woman in a bright blue sweater and khaki pants. Two female ...",
+        "breadcrumb": "716.6K+ reactions  ·  3 years ago",
+        "highlighted_terms": ["elderly"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 94,
+        "rank_group": 80,
+        "position": "center",
+        "serp_features": [],
+        "domain": "amyseden.com",
+        "url": "https://amyseden.com/indoor-activities-for-seniors/",
+        "title": "20 Exciting Indoor Activities for Seniors To Keep Them Active",
+        "description": "Jan 17, 2023 — 20 Fun Indoor Activities For Seniors · Exercise · Play Games · Arts and Crafts · Cook and Bake · Watch Movies · Get On Social Media · Learn A ...Read more",
+        "breadcrumb": "https://amyseden.com › Uncategorized",
+        "highlighted_terms": ["Indoor Activities For Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 95,
+        "rank_group": 81,
+        "position": "center",
+        "serp_features": [],
+        "domain": "frontiermgmt.com",
+        "url": "https://frontiermgmt.com/blog/https-frontiermgmt-com-blog-indoor-activities-for-seniors/",
+        "title": "Indoor Activities for Seniors",
+        "description": "We offer many engaging sit-down games for senior citizens, including classics like bingo, trivia, dominoes, and card games that everyone can enjoy. For those ...Read more",
+        "breadcrumb": "https://frontiermgmt.com › blog › https-frontiermgmt-co...",
+        "highlighted_terms": ["senior"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 96,
+        "rank_group": 82,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.ocmedicare.com",
+        "url": "https://www.ocmedicare.com/senior-health/5-indoor-activities-for-seniors-on-a-rainy-day/",
+        "title": "5 Indoor Activities For Seniors On A Rainy Day",
+        "description": "Keep Moving! Just because you are inside doesn't mean you can't stay physically active. Exercising releases endorphins and helps to reduce stress. Put on your ...Read more",
+        "breadcrumb": "https://www.ocmedicare.com › senior-health › 5-indoor-..."
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 97,
+        "rank_group": 83,
+        "position": "center",
+        "serp_features": [],
+        "domain": "lindabunnell.com",
+        "url": "https://lindabunnell.com/indoor-activities-for-seniors/",
+        "title": "Top 30 Engaging Indoor Activities for Seniors - - Linda Bunnell",
+        "description": "May 17, 2023 — Leisure activities are not only about outdoor activities; indoor activities for seniors can be even more beneficial. Some elderly love setting ...Read more",
+        "breadcrumb": "https://lindabunnell.com › indoor-activities-for-seniors",
+        "highlighted_terms": ["indoor activities for seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 98,
+        "rank_group": 84,
+        "position": "center",
+        "serp_features": [],
+        "domain": "evergreatliving.com",
+        "url": "https://evergreatliving.com/winter-indoor-activities-for-seniors/",
+        "title": "Winter Indoor Activities for Seniors: 15 Fun Ideas",
+        "description": "What are some easy indoor activities for seniors who live alone? ... Some easy options include listening to audiobooks, completing a large-piece puzzle, watching ...Read more",
+        "breadcrumb": "https://evergreatliving.com › Blog",
+        "highlighted_terms": ["indoor activities for seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 99,
+        "rank_group": 85,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=gXEuDU_1W0Q",
+        "title": "10 Senior Games Activities Ideas - Nursing Homes Crafts Fun ...",
+        "description": "Hope you enjoyed guys! Share with all your friends! Discover 10 engaging activities that can transform the daily life of seniors in nursing ...",
+        "breadcrumb": "13.7K+ views  ·  1 year ago",
+        "highlighted_terms": ["activities"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 101,
+        "rank_group": 86,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.facebook.com",
+        "url": "https://www.facebook.com/groups/133301436801420/posts/2942073405924195/",
+        "title": "Absolutely love these low cost ideas to keep the elderly active ...",
+        "description": "Seniors can stay engaged and active with simple, budget-friendly activities like word games, reading, and arts and crafts.",
+        "breadcrumb": "4 comments  ·  3 years ago",
+        "highlighted_terms": ["Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 102,
+        "rank_group": 87,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "in.pinterest.com",
+        "url": "https://in.pinterest.com/jolie0717/activities-for-elderly/",
+        "title": "37 Activities for Elderly ideas | in room activities for seniors, ...",
+        "description": "Activities for Elderly ; Conexão em Equipe 2!   · Classroom Team Games · Friendship Day Games For Kids ; Backyard Obstacle Course Party for Kids · Creative ...",
+        "breadcrumb": "1 year ago",
+        "highlighted_terms": ["Activities for Elderly"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 103,
+        "rank_group": 88,
+        "position": "center",
+        "serp_features": [],
+        "domain": "terrabellaseniorliving.com",
+        "url": "https://terrabellaseniorliving.com/senior-living-blog/8-fun-indoor-activities-for-seniors/",
+        "title": "8 Fun Indoor Activities For Seniors - TerraBella Senior Living",
+        "description": "May 2, 2022 — Indoor Entertainment for Older Adults · Online Games: You can easily download games on your mobile device or computer and start hitting those ...Read more",
+        "breadcrumb": "https://terrabellaseniorliving.com › senior-living-blog",
+        "highlighted_terms": ["Indoor"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 104,
+        "rank_group": 89,
+        "position": "center",
+        "serp_features": [],
+        "domain": "ourelderly.com",
+        "url": "https://ourelderly.com/top-indoor-activities-for-seniors-to-boost-well-being/",
+        "title": "Top Indoor Activities for Seniors to Boost Well-being - OurElderly",
+        "description": "Top Indoor Activities for Seniors to Boost Well-being · Chair Yoga. Chair yoga is a gentle form of yoga that is practiced sitting on a chair or standing while ...Read more",
+        "breadcrumb": "https://ourelderly.com › top-indoor-activities-for-senior...",
+        "highlighted_terms": ["Indoor Activities for Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 105,
+        "rank_group": 90,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.integrated-arts-ages.com",
+        "url": "https://www.integrated-arts-ages.com/blog/29-activities-for-seniors-to-enjoy",
+        "title": "Indoor Activities for Seniors - Integrated Arts for the Ages",
+        "description": "Jun 26, 2024 — 29 Fun & Engaging Indoor Activities that Senior Citizens Can Enjoy · Acting Classes · Board Games · Card Games · Jigsaw Puzzles · Tai Chi · Chair ...Read more",
+        "breadcrumb": "https://www.integrated-arts-ages.com › blog › 29-activit...",
+        "highlighted_terms": ["Fun"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 106,
+        "rank_group": 91,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=zB4ai_OZBRA",
+        "title": "Fun & Engaging Activities for Seniors to Stay Active & Social!",
+        "description": "Engaging seniors in activities like reading, group exercise, creative pursuits, games, memory activities, and outdoor fun boosts well-being.",
+        "breadcrumb": "7.5K+ views  ·  1 year ago",
+        "highlighted_terms": ["seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 107,
+        "rank_group": 92,
+        "position": "center",
+        "serp_features": [],
+        "domain": "seniorhealthcareteam.com",
+        "url": "https://seniorhealthcareteam.com/articles/10-indoor-activities-for-seniors/",
+        "title": "10 Indoor Activities to Keep Us Engaged as we Age",
+        "description": "Do you enjoy board games? These fun indoor activities for seniors (or anyone) are a great way to spend time while keeping your mind sharp. Classics like ...Read more",
+        "breadcrumb": "https://seniorhealthcareteam.com › Articles",
+        "highlighted_terms": ["indoor activities for seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 108,
+        "rank_group": 93,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.pinterest.com",
+        "url": "https://www.pinterest.com/assistedlivinglocators/fun-activities-for-seniors/",
+        "title": "400 Fun Activities for Seniors ideas",
+        "description": "Jan 28, 2025 - Welcome to our \"Fun Activities For Seniors\" board! Dive into engaging ideas for senior citizens, including games, creative crafts, ...",
+        "breadcrumb": "2 years ago",
+        "highlighted_terms": ["Fun Activities For Seniors"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 109,
+        "rank_group": 94,
+        "position": "center",
+        "serp_features": [],
+        "domain": "www.griswoldcare.com",
+        "url": "https://www.griswoldcare.com/blog/indoor-winter-activities-for-seniors/",
+        "title": "Indoor Winter Activities for Seniors",
+        "description": "Jan 8, 2019 — Find indoor activities for elderly people this winter, including yoga, trivia, shopping, museums, and hobbies that encourage social ...",
+        "breadcrumb": "https://www.griswoldcare.com › blog › indoor-winter-a...",
+        "highlighted_terms": ["indoor activities for elderly"]
+      },
+      {
+        "type": "organic",
+        "rank_absolute": 110,
+        "rank_group": 95,
+        "position": "center",
+        "serp_features": ["video"],
+        "domain": "www.facebook.com",
+        "url": "https://www.facebook.com/Tyla/videos/mobility-games-for-older-people/641046738095216/",
+        "title": "This care home really goes the extra mile to get their residents ...",
+        "description": "Residents, mostly elderly women seated in chairs or wheelchairs, participate enthusiastically in multiple activities aimed at maintaining ...",
+        "breadcrumb": "5.1K+ reactions  ·  3 years ago",
+        "highlighted_terms": ["elderly"]
+      }
+    ]
+  },
+  "serpTimeout": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"error\": \"Task did not complete within timeout\",\n  \"task_id\": 335299888,\n  \"polling_attempts\": 12,\n  \"elapsed_ms\": 60812,\n  \"suggestion\": \"Use 'getSerpTaskResults' or 'getSerpTaskAdvancedResults' to check task status later\"\n}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}
