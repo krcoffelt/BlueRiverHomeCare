@@ -24,13 +24,16 @@ const marqueeItems = [
         src={heroImage}
         alt="Caregiver spending time with an older adult at home"
         loading="eager"
+        fetchpriority="high"
         widths={[720, 1080, 1440, 1800]}
         sizes="(max-width: 767px) calc(100vw - 30px), calc(100vw - 60px)"
       />
       <div class="ref-hero-overlay"></div>
       <div class="ref-hero-copy" data-reveal="hero">
         <p class="ref-pill ref-pill-on-dark">Serving the Kansas City metro</p>
-        <h1 id="home-hero-title">Home care that feels right at home.</h1>
+        <h1 id="home-hero-title">
+          In-home senior care in Belton &amp; South Kansas City.
+        </h1>
         <p>
           Companionship and practical in-home care for older adults across the
           Kansas City metro, planned around familiar routines and the help their
@@ -39,13 +42,22 @@ const marqueeItems = [
         <Button href="/consultation/">Schedule a Free Consultation</Button>
       </div>
       <div class="ref-hero-notch" aria-hidden="true"></div>
-      <div class="ref-marquee" aria-label="Blue River home care support">
+      <div
+        class="ref-marquee"
+        role="group"
+        aria-label="Blue River home care support"
+      >
         <div class="ref-marquee-track">
           {
-            [...marqueeItems, ...marqueeItems].map((item) => {
+            [...marqueeItems, ...marqueeItems].map((item, index) => {
               const Icon = item.icon;
               return (
-                <div class="ref-marquee-item">
+                <div
+                  class="ref-marquee-item"
+                  aria-hidden={
+                    index >= marqueeItems.length ? "true" : undefined
+                  }
+                >
                   <span class="ref-marquee-icon">
                     <Icon size={24} />
                   </span>
